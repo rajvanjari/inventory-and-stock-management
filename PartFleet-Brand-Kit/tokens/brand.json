@@ -1,0 +1,78 @@
+{
+  "brand": {
+    "name": "PartFleet",
+    "tagline": "Every Part. Under Control."
+  },
+  "color": {
+    "navy": "#172C43",
+    "orange": "#F47B20",
+    "steel": "#64748B",
+    "cloud": "#F5F7FA",
+    "white": "#FFFFFF",
+    "ink": "#132234",
+    "border": "#D9E1E9",
+    "navy-hover": "#203D5A",
+    "orange-hover": "#F58A37",
+    "focus": "#1E5E97",
+    "success": "#166534",
+    "success-bg": "#DCFCE7",
+    "warning": "#92400E",
+    "warning-bg": "#FEF3C7",
+    "danger": "#B42318",
+    "danger-bg": "#FEE4E2",
+    "info": "#1E40AF",
+    "info-bg": "#DBEAFE",
+    "muted": "#52647B"
+  },
+  "typography": {
+    "heading": "Manrope, Inter, system-ui, sans-serif",
+    "body": "Inter, system-ui, sans-serif",
+    "mono": "ui-monospace, SFMono-Regular, Consolas, monospace",
+    "weights": [
+      400,
+      700
+    ],
+    "sizesPx": {
+      "caption": 12,
+      "table": 14,
+      "body": 14,
+      "large": 16,
+      "h3": 20,
+      "h2": 24,
+      "h1": 32,
+      "hero": 56
+    }
+  },
+  "spacingPx": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40,
+    48,
+    64,
+    80,
+    96
+  ],
+  "radiusPx": {
+    "small": 4,
+    "control": 6,
+    "card": 8,
+    "large": 12
+  },
+  "motionMs": {
+    "fast": 120,
+    "standard": 180,
+    "slow": 240
+  },
+  "layoutPx": {
+    "sidebar": 248,
+    "collapsedSidebar": 64,
+    "header": 64,
+    "tableRow": 52,
+    "input": 42
+  }
+}

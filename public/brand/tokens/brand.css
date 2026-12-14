@@ -1,0 +1,36 @@
+/* PartFleet brand tokens; map local paths through your bundler. */
+@font-face { font-family: Inter; src: url("../fonts/inter-400.woff") format("woff"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: Inter; src: url("../fonts/inter-700.woff") format("woff"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: Manrope; src: url("../fonts/manrope-400.woff") format("woff"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: Manrope; src: url("../fonts/manrope-700.woff") format("woff"); font-style: normal; font-weight: 700; font-display: swap; }
+:root {
+  --pf-navy: #172C43;
+  --pf-orange: #F47B20;
+  --pf-steel: #64748B;
+  --pf-muted: #52647B;
+  --pf-cloud: #F5F7FA;
+  --pf-white: #FFFFFF;
+  --pf-ink: #132234;
+  --pf-border: #D9E1E9;
+  --pf-navy-hover: #203D5A;
+  --pf-orange-hover: #F58A37;
+  --pf-focus: #1E5E97;
+  --pf-success: #166534;
+  --pf-success-bg: #DCFCE7;
+  --pf-warning: #92400E;
+  --pf-warning-bg: #FEF3C7;
+  --pf-danger: #B42318;
+  --pf-danger-bg: #FEE4E2;
+  --pf-info: #1E40AF;
+  --pf-info-bg: #DBEAFE;
+  --pf-font-body: Inter, system-ui, sans-serif;
+  --pf-font-heading: Manrope, Inter, system-ui, sans-serif;
+  --pf-font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --pf-radius-control: 6px;
+  --pf-radius-card: 8px;
+  --pf-shadow-menu: 0 8px 28px rgb(23 44 67 / 10%);
+  --pf-motion-fast: 120ms;
+  --pf-motion-standard: 180ms;
+  --pf-sidebar-width: 248px;
+  --pf-header-height: 64px;
+}
